@@ -1,0 +1,2 @@
+#include "accountHolder.h"
+accountHolder::accountHolder(int phoneNumber, std::string name, std::string address, std::string password, double balance) : Person(phoneNumber, name, address, password, "accountHoldersInfo.txt"), balance(balance) {}
